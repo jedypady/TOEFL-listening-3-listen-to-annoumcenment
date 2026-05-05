@@ -1,0 +1,6 @@
+{
+  "name": "Remix: TOEFL Listening: Listen to an Announcement Task",
+  "description": "An application to practice listening comprehension. Users listen to a short, AI-generated academic announcement and answer two multiple-choice questions to test their understanding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
